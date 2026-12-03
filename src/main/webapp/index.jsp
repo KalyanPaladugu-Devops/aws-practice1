@@ -108,7 +108,7 @@ h1 {
 <h1>DEVOPS</h1>
 
 <div class="subtitle">
-    AUTOMATE • DEPLOY • INNOVATE
+    AUTOMATE • DEPLOY • INNOVATE By Kalyan
 </div>
 
 </body>
